@@ -1,3 +1,3 @@
 interface RateLimiter{
-    boolean allow(request);
+    boolean allow(String key);
 }
