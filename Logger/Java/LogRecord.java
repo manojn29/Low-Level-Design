@@ -1,0 +1,1 @@
+record LogRecord(String timestamp, String log, String logLevel, String thread) {}
